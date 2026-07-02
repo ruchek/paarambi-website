@@ -1,0 +1,28 @@
+# Paarambi AI
+
+> Paarambi AI is an applied-AI studio based in Pune, Maharashtra, India and a turnkey technology partner delivering generative AI and LLM applications, machine learning, data engineering, and intelligent automation. Tagline: "Applied AI, beautifully delivered."
+
+Paarambi AI is the AI practice of Paarambi (Paarambi Communications). It helps organizations move AI from idea to measurable impact, with senior, hands-on teams and a production-first approach. Method: Imagine, Ideate, Invest, Interact, Impact, Inspire. Based in Pune; serving clients across India and worldwide.
+
+## Core services
+
+- **Generative AI & LLM Apps**: production copilots, assistants, RAG and semantic search, agents, fine-tuning.
+- **Machine Learning**: predictive models, computer vision, and MLOps.
+- **Data & Analytics**: data pipelines, warehousing, dashboards, decision intelligence.
+- **Intelligent Automation**: agentic workflows, integrations, and process automation.
+
+## Key pages
+
+- [Home](https://paarambi.ai/): overview, principles, services, and method.
+- [Services](https://paarambi.ai/services): all disciplines and the engagement method.
+- [Generative AI & ML](https://paarambi.ai/services/genai-ml): GenAI/LLM and machine learning in depth.
+- [Data & Automation](https://paarambi.ai/services/data-automation): data, analytics, and intelligent automation in depth.
+- [Insights](https://paarambi.ai/insights): articles and field notes.
+- [About](https://paarambi.ai/about): the studio and how it works.
+- [Contact](https://paarambi.ai/contact): start a conversation.
+
+## Contact
+
+- General: hello@paarambi.ai
+- Data protection: privacy@paarambi.ai
+- Location: Pune, Maharashtra, India (serves clients across India and worldwide)

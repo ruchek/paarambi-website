@@ -1,0 +1,77 @@
+@import './tokens.css';
+
+/* Self-hosted brand fonts (display: swap baked into @fontsource files). */
+@import '@fontsource/dosis/500.css';
+@import '@fontsource/dosis/600.css';
+@import '@fontsource/dosis/700.css';
+@import '@fontsource/open-sans/400.css';
+@import '@fontsource/open-sans/600.css';
+@import '@fontsource/open-sans/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background font-body text-body-md text-on-surface antialiased;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+}
+
+@layer components {
+  /* Centered content column: max-w container with responsive side margins. */
+  .container-app {
+    @apply mx-auto w-full max-w-container px-margin-mobile md:px-margin-tablet lg:px-margin-desktop;
+  }
+}
+
+@layer utilities {
+  /* Black-toned monochrome treatment for reused brand imagery (photos): keeps
+     detail but reads as black/charcoal so it suits the light + red theme. */
+  .img-mono {
+    filter: grayscale(1) contrast(1.08) brightness(0.5);
+  }
+  /* Solid black for transparent line-art icons (every visible pixel → black). */
+  .img-black {
+    filter: brightness(0);
+  }
+}
+
+/* Respect prefers-reduced-motion globally. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
